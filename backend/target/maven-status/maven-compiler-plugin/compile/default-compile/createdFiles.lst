@@ -1,0 +1,3 @@
+com\example\pdfremover\service\PdfService.class
+com\example\pdfremover\controller\PdfController.class
+com\example\pdfremover\PdfRemoverApplication.class
